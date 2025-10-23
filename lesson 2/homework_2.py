@@ -136,6 +136,5 @@ class Logger:
 l_1 = Logger()
 l_2 = Logger()
 print(l_1 is l_2)
-
 # ======================================
 # """
