@@ -68,5 +68,3 @@ setattr(User, "email", "new_homework@mail.com")
 delattr(User, "role")
 print(getattr(User, "role", "Не найдено"))
 print(User.__dict__)
-
-
